@@ -45,6 +45,23 @@ not a walk-through):
   floating "+N" and updates the harvest inventory at once; selling is one
   click with a coin sound.
 - Sounds were missing: all SFX are synthesized with WebAudio (no files).
+- Second-pass screenshot fixes (after viewing the first four frames):
+  staged frames no longer carry leftover "watered"/"+1" floater labels;
+  moisture drops moved to the plot's bottom-left corner so they never
+  cover the crop or the floater text; same-plot floaters now stack instead
+  of printing on top of each other; the tooltip is hidden in staged
+  frames (the gold hover border stays) so it never hides a crop; the
+  Master Gardener badge moved beside the title so it cannot overlap the
+  tool indicator; the harvest basket now lays its items out 2×2 so the
+  fourth crop is not cut off; the gardener's name label shortened to
+  "Moss" so the pond no longer covers it.
+- Rules fix found while staging the winter frame: planting kept the old
+  soil moisture, so a winter planting could never wither — a fresh seed
+  now starts in dry soil (`plantPlot` resets moisture, `harvestPlot`
+  returns a plain empty plot).
+- Shot-farmer fix: buying seeds "up to a target" spent the whole purse on
+  day one and later days could not replant — the farmer now buys only
+  what that day's planting plan needs, keeping a 5-coin reserve.
 
 ## How to play
 
